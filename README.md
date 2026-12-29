@@ -1,7 +1,7 @@
 Hi there, I'm Marcel Barrios! 👋
 Full-Stack Engineer | Veteran | Applied Computer Science Student
 
-I'm a passionate full-stack engineer currently pursuing a Bachelor's degree in Applied Computer Science at Dominican University of California.
+I'm a passionate full-stack engineer currently pursuing a Bachelor's degree in Information Technology at Arizona State University.
 
 My journey into technology is built on a solid foundation from my time in the military, where I served for two and a half years as an Electronics Technician and provided IT support. This experience honed my problem-solving skills and technical abilities, which I now apply to designing and building innovative web solutions.
 
@@ -28,7 +28,7 @@ Here are some of the technologies I work with:
 
 🇺🇸 **About My Background**
 
-🎓 Studying Applied Computer Science at Dominican University of California.
+🎓 Studying Information Technology at Arizona State University.
 
 🎖️ Proud Veteran with 2.5 years of service in the military.
 
